@@ -1,0 +1,21 @@
+# Sensitive config files
+**/application.properties
+**/application.yml
+
+# Maven
+**/target/
+**/.mvn/
+**/mvnw
+**/mvnw.cmd
+
+# VSCode
+.vscode/
+
+# Java
+**/*.class
+**/*.jar
+**/*.war
+
+# OS files
+.DS_Store
+Thumbs.db

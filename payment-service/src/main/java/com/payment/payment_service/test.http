@@ -1,0 +1,13 @@
+### Create a new payment
+POST http://localhost:8081/api/payments/initiate
+Content-Type: application/json
+
+{
+    "senderId": "user123",
+    "receiverId": "user456",
+    "amount": 5000.00,
+    "currency": "INR"
+}
+
+### Get a payment (replace with actual paymentId from above response)
+GET http://localhost:8081/api/payments/your-payment-id-here
